@@ -11,7 +11,7 @@ permissions:
 
 jobs:
   snyk:
-    uses: activeprospect/github-action-workflows/.github/workflows/snyk.yml@master
+    uses: PlatformShared/github-action-workflows/.github/workflows/snyk.yml@master
     with:
       setup_node: false
     secrets:
